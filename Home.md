@@ -6,10 +6,10 @@ _Random vectors_:
 
 *MatLab: rand*
 - Numpy: 
-   - [ ] np.rand 
-   - [ ] np.uniform
-   - [ ] np.linspace  
-   - [ ] np.arrange 
+- [ ] np.rand 
+- [ ] np.uniform
+- [ ] np.linspace  
+- [ ] np.arrange 
 
 ***
 

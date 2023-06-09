@@ -23,3 +23,7 @@ Fs,T,L,& t
 OR
 ...
 
+***
+***
+## How to copy LaTeX from Wikipedia
+![Sawtooth]()

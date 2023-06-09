@@ -26,4 +26,4 @@ OR
 ***
 ***
 ## How to copy LaTeX from Wikipedia
-![Sawtooth]()
+![Sawtooth](https://github.com/csea-lab/m2py-tutorials/blob/7b18e337ae0b836237613b5ce0d645d31bdd5749/gh_wiki_imgs/copy_LaTeX_from_WP_3k.gif)

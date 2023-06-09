@@ -4,8 +4,12 @@ Welcome to the m2py-tutorials wiki!
 
 _Random vectors_:
 
-- MatLab: rand  
-- Numpy: np.rand or np.uniform OR np.linspace or np.arrange 
+*MatLab: rand*
+- Numpy: 
+   - [] np.rand 
+   - [] np.uniform
+   - [] np.linspace  
+   - [] np.arrange 
 
 - Brownian noise: 
    - [Scipy-Cookbook: Brownian](https://scipy-cookbook.readthedocs.io/items/BrownianMotion.html)
